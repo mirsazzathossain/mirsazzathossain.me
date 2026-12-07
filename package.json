@@ -34,7 +34,7 @@
     "@astrojs/prism": "^4.1.1",
     "@astrojs/react": "^7.1.9",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "^12.0.0",
     "@giscus/react": "^3.1.0",
     "@tailwindcss/typography": "^0.5.20",
