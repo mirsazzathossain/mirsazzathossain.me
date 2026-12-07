@@ -1,6 +1,6 @@
 {
   "tz": "Asia/Dhaka · UTC+6",
-  "rangeLabel": "Nov 30 – Dec 6, 2026",
+  "rangeLabel": "Dec 7 – 13, 2026",
   "days": [
     "Mon",
     "Tue",
@@ -11,13 +11,13 @@
     "Sun"
   ],
   "dates": [
-    "Nov 30",
-    "Dec 1",
-    "Dec 2",
-    "Dec 3",
-    "Dec 4",
-    "Dec 5",
-    "Dec 6"
+    "Dec 7",
+    "Dec 8",
+    "Dec 9",
+    "Dec 10",
+    "Dec 11",
+    "Dec 12",
+    "Dec 13"
   ],
   "hours": [
     "8am",
