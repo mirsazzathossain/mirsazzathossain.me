@@ -7,7 +7,7 @@
     "year": 2023,
     "venue": "",
     "citation_count": 15,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "e5wmG9Sq2KIC",
@@ -16,8 +16,8 @@
     "authors": [],
     "year": 2025,
     "venue": "",
-    "citation_count": 12,
-    "citation_updated": "2026-11-30"
+    "citation_count": 13,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "O3NaXMp0MMsC",
@@ -26,8 +26,8 @@
     "authors": [],
     "year": 2025,
     "venue": "",
-    "citation_count": 10,
-    "citation_updated": "2026-11-30"
+    "citation_count": 11,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "-f6ydRqryjwC",
@@ -36,8 +36,8 @@
     "authors": [],
     "year": 2025,
     "venue": "",
-    "citation_count": 4,
-    "citation_updated": "2026-11-30"
+    "citation_count": 5,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "HoB7MX3m0LUC",
@@ -46,8 +46,18 @@
     "authors": [],
     "year": 2026,
     "venue": "",
-    "citation_count": 3,
-    "citation_updated": "2026-11-30"
+    "citation_count": 4,
+    "citation_updated": "2026-12-30"
+  },
+  {
+    "id": "2P1L_qKh6hAC",
+    "type": "article",
+    "title": "How Good LLMs Are at Answering Bangla Medical Visual Questions? Dataset and Benchmarking",
+    "authors": [],
+    "year": 2026,
+    "venue": "",
+    "citation_count": 4,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "hMod-77fHWUC",
@@ -56,8 +66,8 @@
     "authors": [],
     "year": 2025,
     "venue": "",
-    "citation_count": 3,
-    "citation_updated": "2026-11-30"
+    "citation_count": 4,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "iH-uZ7U-co4C",
@@ -67,7 +77,17 @@
     "year": 2025,
     "venue": "",
     "citation_count": 3,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
+  },
+  {
+    "id": "k_IJM867U9cC",
+    "type": "article",
+    "title": "R-MMA: Enhancing vision-language models with recurrent adapters for few-shot and cross-domain generalization",
+    "authors": [],
+    "year": 2026,
+    "venue": "",
+    "citation_count": 2,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "GnPB-g6toBAC",
@@ -77,17 +97,7 @@
     "year": 2025,
     "venue": "",
     "citation_count": 2,
-    "citation_updated": "2026-11-30"
-  },
-  {
-    "id": "TQgYirikUcIC",
-    "type": "article",
-    "title": "Rgc-bent: A novel dataset for bent radio galaxy classification",
-    "authors": [],
-    "year": 2025,
-    "venue": "",
-    "citation_count": 2,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "cFHS6HbyZ2cC",
@@ -97,27 +107,7 @@
     "year": 2026,
     "venue": "",
     "citation_count": 1,
-    "citation_updated": "2026-11-30"
-  },
-  {
-    "id": "2P1L_qKh6hAC",
-    "type": "article",
-    "title": "How Good LLMs Are at Answering Bangla Medical Visual Questions? Dataset and Benchmarking",
-    "authors": [],
-    "year": 2026,
-    "venue": "",
-    "citation_count": 1,
-    "citation_updated": "2026-11-30"
-  },
-  {
-    "id": "k_IJM867U9cC",
-    "type": "article",
-    "title": "R-MMA: Enhancing Vision-Language Models with Recurrent Adapters for Few-Shot and Cross-Domain Generalization",
-    "authors": [],
-    "year": 2026,
-    "venue": "",
-    "citation_count": 1,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "YFjsv_pBGBYC",
@@ -127,7 +117,17 @@
     "year": 2025,
     "venue": "",
     "citation_count": 1,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
+  },
+  {
+    "id": "hC7cP41nSMkC",
+    "type": "article",
+    "title": "SloMo-Fast: Slow-Momentum and Fast-Adaptive Teachers for Source-Free Continual Test-Time Adaptation",
+    "authors": [],
+    "year": 2025,
+    "venue": "",
+    "citation_count": 1,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "u_35RYKgDlwC",
@@ -137,7 +137,7 @@
     "year": 2025,
     "venue": "",
     "citation_count": 1,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "R3hNpaxXUhUC",
@@ -147,7 +147,17 @@
     "year": 2025,
     "venue": "",
     "citation_count": 1,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
+  },
+  {
+    "id": "TQgYirikUcIC",
+    "type": "article",
+    "title": "Rgc-bent: A novel dataset for bent radio galaxy classification",
+    "authors": [],
+    "year": 2025,
+    "venue": "",
+    "citation_count": 1,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "qUcmZB5y_30C",
@@ -157,7 +167,17 @@
     "year": 2024,
     "venue": "",
     "citation_count": 1,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
+  },
+  {
+    "id": "b0M2c_1WBrUC",
+    "type": "article",
+    "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+    "authors": [],
+    "year": 2026,
+    "venue": "",
+    "citation_count": 0,
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "bFI3QPDXJZMC",
@@ -167,7 +187,7 @@
     "year": 2026,
     "venue": "",
     "citation_count": 0,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
     "id": "M05iB0D1s5AC",
@@ -177,26 +197,16 @@
     "year": 2025,
     "venue": "",
     "citation_count": 0,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   },
   {
-    "id": "isC4tDSrTZIC",
+    "id": "abG-DnoFyZgC",
     "type": "article",
-    "title": "E-PCN: Jet Tagging with Explainable Particle Chebyshev Networks Using Kinematic Features",
+    "title": "KIGNet: Physics-Motivated Multi-Graph Representation Learning for Explainable Jet Tagging",
     "authors": [],
     "year": 2025,
     "venue": "",
     "citation_count": 0,
-    "citation_updated": "2026-11-30"
-  },
-  {
-    "id": "hC7cP41nSMkC",
-    "type": "article",
-    "title": "SloMo-Fast: Slow-Momentum and Fast-Adaptive Teachers for Source-Free Continual Test-Time Adaptation",
-    "authors": [],
-    "year": 2025,
-    "venue": "",
-    "citation_count": 0,
-    "citation_updated": "2026-11-30"
+    "citation_updated": "2026-12-30"
   }
 ]
